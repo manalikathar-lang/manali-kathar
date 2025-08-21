@@ -1,0 +1,4 @@
+const userschema = mongoose.schema({
+Name:{type: String,required: tru},
+email:{type:String,required:tru,unique:tru}
+});
